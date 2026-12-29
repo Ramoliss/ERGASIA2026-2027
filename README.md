@@ -61,7 +61,7 @@ Browser (HTML/CSS/JS, fetch)  ⇄  Flask server.py (PUBLIC_FILES + /api/*)  ⇄ 
  
 | Μέθοδος | Διαδρομή | Παράμετροι / Σώμα (JSON) | Επιτυχία | Σφάλματα |
 | :--- | :--- | :--- | :--- | :--- |
-| **GET** | `/api/rooms` | Query (προαιρετικά): `?checkin=YYYY-MM-DD&checkout=YYYY-MM-DD&guests=N` | `200` `[{id, name, type, capacity, price_per_night, amenities, image, image_alt, available, total_price}]` | `400` (λάθος ημερομηνίες ή `checkout <= checkin`) |
+| **GET** | `/api/rooms` | Query: `?checkin=YYYY-MM-DD&checkout=YYYY-MM-DD&guests=N` | `200` `[{id, name, type, capacity, price_per_night, amenities, image, image_alt, available, total_price}]` | `400` (λάθος ημερομηνίες ή `checkout <= checkin`) |
 | **POST** | `/api/register` | `name, email, phone, password` | `201` `{id, name, email, phone}` και σύνδεση χρήστη | `400` (κενά πεδία, λάθος email/τηλέφωνο, κωδικός < 8 χαρ.), `409` (το email υπάρχει) |
 | **POST** | `/api/login` | `email, password` | `200` `{id, name, email, phone}` | `401` `{"error": "Λάθος email ή κωδικός."}` |
 | **POST** | `/api/logout` | – | `200` `{"message": "..."}` | – |
