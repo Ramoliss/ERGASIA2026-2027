@@ -1,0 +1,6 @@
+bookings.db
+cookie.txt
+cookie2.txt
+__pycache__/
+*.pyc
+.env
