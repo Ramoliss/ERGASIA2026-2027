@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Σύνδεση – Lerna Rooms</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script src="account.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Μετάβαση στο περιεχόμενο</a>
+  <header>
+    <p class="brand">Lerna Rooms <span>Μύλοι Αργολίδας</span></p>
+    <nav aria-label="Κύριο μενού">
+      <ul>
+        <li><a href="index.html">Αρχική</a></li>
+        <li><a href="rooms.html">Δωμάτια</a></li>
+        <li><a href="booking.html">Κράτηση</a></li>
+        <li><a href="my-bookings.html">Οι κρατήσεις μου</a></li>
+        <li><a href="contact.html">Επικοινωνία</a></li>
+        <li id="account"><a href="login.html" aria-current="page">Σύνδεση</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main" tabindex="-1">
+    <noscript><p class="box error">Η αναζήτηση και η κράτηση χρειάζονται JavaScript. Μπορείτε να μας καλέσετε: <a href="tel:+302751042480">2751 042480</a>.</p></noscript>
+    <h1>Σύνδεση</h1>
+    <form id="login-form" class="narrow" novalidate>
+      <div class="field">
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" aria-describedby="email-error" autocomplete="email">
+        <span class="field-error" id="email-error"></span>
+      </div>
+      <div class="field">
+        <label for="password">Κωδικός</label>
+        <input id="password" name="password" type="password" aria-describedby="password-error" autocomplete="current-password">
+        <span class="field-error" id="password-error"></span>
+      </div>
+      <p class="form-error" role="alert"></p>
+      <button type="submit">Σύνδεση</button>
+    </form>
+    <p>Δεν έχετε λογαριασμό; <a id="register-link" href="register.html">Εγγραφή</a></p>
+  </main>
+  <footer>
+    <p>Lerna Rooms · Παραλία Μύλων, Αργολίδα 21200 · <a href="tel:+302751042480">2751 042480</a></p>
+    <p>Φοιτητική εργασία ΑΣΔ 2026–27. Δεν είναι επίσημος ιστότοπος της επιχείρησης.</p>
+  </footer>
+</body>
+</html>

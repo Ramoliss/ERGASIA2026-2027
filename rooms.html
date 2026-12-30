@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Δωμάτια και τιμές – Lerna Rooms</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script src="account.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Μετάβαση στο περιεχόμενο</a>
+  <header>
+    <p class="brand">Lerna Rooms <span>Μύλοι Αργολίδας</span></p>
+    <nav aria-label="Κύριο μενού">
+      <ul>
+        <li><a href="index.html">Αρχική</a></li>
+        <li><a href="rooms.html" aria-current="page">Δωμάτια</a></li>
+        <li><a href="booking.html">Κράτηση</a></li>
+        <li><a href="my-bookings.html">Οι κρατήσεις μου</a></li>
+        <li><a href="contact.html">Επικοινωνία</a></li>
+        <li id="account"><a href="login.html">Σύνδεση</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main" tabindex="-1">
+    <noscript><p class="box error">Η αναζήτηση και η κράτηση χρειάζονται JavaScript. Μπορείτε να μας καλέσετε: <a href="tel:+302751042480">2751 042480</a>.</p></noscript>
+    <h1>Δωμάτια και τιμές</h1>
+    <section class="box" aria-labelledby="search-title">
+      <h2 id="search-title">Αναζήτηση για τις ημερομηνίες σας</h2>
+      <form id="room-search" class="row" action="rooms.html" method="get" novalidate>
+      <div class="field">
+        <label for="checkin">Άφιξη</label>
+        <input id="checkin" name="checkin" type="date" aria-describedby="checkin-error" >
+        <span class="field-error" id="checkin-error"></span>
+      </div>
+      <div class="field">
+        <label for="checkout">Αναχώρηση</label>
+        <input id="checkout" name="checkout" type="date" aria-describedby="checkout-error" >
+        <span class="field-error" id="checkout-error"></span>
+      </div>
+      <div class="field">
+        <label for="guests">Άτομα</label>
+        <input id="guests" name="guests" type="number" aria-describedby="guests-error" min="1" max="5" inputmode="numeric">
+        <span class="field-error" id="guests-error"></span>
+      </div>
+        <button type="submit">Αναζήτηση</button>
+      </form>
+    </section>
+    <p id="status" role="status">Φόρτωση δωματίων…</p>
+    <ul id="rooms" class="cards"></ul>
+  </main>
+  <footer>
+    <p>Lerna Rooms · Παραλία Μύλων, Αργολίδα 21200 · <a href="tel:+302751042480">2751 042480</a></p>
+    <p>Φοιτητική εργασία ΑΣΔ 2026–27. Δεν είναι επίσημος ιστότοπος της επιχείρησης.</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Οι κρατήσεις μου – Lerna Rooms</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script src="account.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Μετάβαση στο περιεχόμενο</a>
+  <header>
+    <p class="brand">Lerna Rooms <span>Μύλοι Αργολίδας</span></p>
+    <nav aria-label="Κύριο μενού">
+      <ul>
+        <li><a href="index.html">Αρχική</a></li>
+        <li><a href="rooms.html">Δωμάτια</a></li>
+        <li><a href="booking.html">Κράτηση</a></li>
+        <li><a href="my-bookings.html" aria-current="page">Οι κρατήσεις μου</a></li>
+        <li><a href="contact.html">Επικοινωνία</a></li>
+        <li id="account"><a href="login.html">Σύνδεση</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main" tabindex="-1">
+    <noscript><p class="box error">Η αναζήτηση και η κράτηση χρειάζονται JavaScript. Μπορείτε να μας καλέσετε: <a href="tel:+302751042480">2751 042480</a>.</p></noscript>
+    <h1>Οι κρατήσεις μου</h1>
+    <p id="status" role="status">Φόρτωση…</p>
+    <ul id="bookings" class="cards"></ul>
+  </main>
+  <footer>
+    <p>Lerna Rooms · Παραλία Μύλων, Αργολίδα 21200 · <a href="tel:+302751042480">2751 042480</a></p>
+    <p>Φοιτητική εργασία ΑΣΔ 2026–27. Δεν είναι επίσημος ιστότοπος της επιχείρησης.</p>
+  </footer>
+</body>
+</html>
